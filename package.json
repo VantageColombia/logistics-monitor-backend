@@ -1,0 +1,18 @@
+{
+  "name": "logistics-monitor-backend",
+  "version": "1.0.0",
+  "description": "API sencilla para Logistics Monitor - expone servicios logísticos en memoria",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
